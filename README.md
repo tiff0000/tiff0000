@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.gif" alt="Tiffany Yang — AI engineer and full-stack builder. Animated neural network beside a typing introduction." width="960" />
+  <img src="assets/banner.gif" alt="Tiffany Yang — FDE and full-stack builder. Animated neural network beside a typing introduction." width="960" />
 </p>
 
 TypeScript ·  React · NestJS · Python · PostgreSQL · LangChain · LangGraph · LangFuse · LangSmith · AWS
