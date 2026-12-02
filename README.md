@@ -1,7 +1,10 @@
 <p align="center">
   <img src="assets/banner.gif" alt="Tiffany Yang — AI engineer and full-stack builder. Animated neural network beside a typing introduction." width="960" />
 </p>
-TypeScript ·  React · NestJS · Python · PostgreSQL · LangChain · LangGraph · OpenAI Agents SDK ·
+
+TypeScript ·  React · NestJS · Python · PostgreSQL · LangChain · LangGraph · LangFuse · LangSmith · AWS
+
+
 
 <!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Austin5925/Austin5925/output/github-contribution-grid-snake-dark.svg">
